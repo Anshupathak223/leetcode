@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1796-second-largest-digit-in-a-string](https://github.com/Anshupathak223/leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Anshupathak223/leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2351-first-letter-to-appear-twice](https://github.com/Anshupathak223/leetcode/tree/master/2351-first-letter-to-appear-twice) |
+| [3146-permutation-difference-between-two-strings](https://github.com/Anshupathak223/leetcode/tree/master/3146-permutation-difference-between-two-strings) |
 | [3498-reverse-degree-of-a-string](https://github.com/Anshupathak223/leetcode/tree/master/3498-reverse-degree-of-a-string) |
 ## Trie
 |  |
@@ -100,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1189-maximum-number-of-balloons](https://github.com/Anshupathak223/leetcode/tree/master/1189-maximum-number-of-balloons) |
 | [1796-second-largest-digit-in-a-string](https://github.com/Anshupathak223/leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 | [2351-first-letter-to-appear-twice](https://github.com/Anshupathak223/leetcode/tree/master/2351-first-letter-to-appear-twice) |
+| [3146-permutation-difference-between-two-strings](https://github.com/Anshupathak223/leetcode/tree/master/3146-permutation-difference-between-two-strings) |
 ## Matrix
 |  |
 | ------- |
