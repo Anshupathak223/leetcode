@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Anshupathak223/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/Anshupathak223/leetcode/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Anshupathak223/leetcode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Anshupathak223/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Anshupathak223/leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Anshupathak223/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2511-maximum-enemy-forts-that-can-be-captured](https://github.com/Anshupathak223/leetcode/tree/master/2511-maximum-enemy-forts-that-can-be-captured) |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1189-maximum-number-of-balloons](https://github.com/Anshupathak223/leetcode/tree/master/1189-maximum-number-of-balloons) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Anshupathak223/leetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1796-second-largest-digit-in-a-string](https://github.com/Anshupathak223/leetcode/tree/master/1796-second-largest-digit-in-a-string) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Anshupathak223/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Anshupathak223/leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Anshupathak223/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2351-first-letter-to-appear-twice](https://github.com/Anshupathak223/leetcode/tree/master/2351-first-letter-to-appear-twice) |
@@ -204,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0633-sum-of-square-numbers](https://github.com/Anshupathak223/leetcode/tree/master/0633-sum-of-square-numbers) |
 | [0821-shortest-distance-to-a-character](https://github.com/Anshupathak223/leetcode/tree/master/0821-shortest-distance-to-a-character) |
 | [0917-reverse-only-letters](https://github.com/Anshupathak223/leetcode/tree/master/0917-reverse-only-letters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Anshupathak223/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2511-maximum-enemy-forts-that-can-be-captured](https://github.com/Anshupathak223/leetcode/tree/master/2511-maximum-enemy-forts-that-can-be-captured) |
 ## Bracket Sequences
 |  |
