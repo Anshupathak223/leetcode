@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0917-reverse-only-letters](https://github.com/Anshupathak223/leetcode/tree/master/0917-reverse-only-letters) |
 | [1002-find-common-characters](https://github.com/Anshupathak223/leetcode/tree/master/1002-find-common-characters) |
 | [1021-remove-outermost-parentheses](https://github.com/Anshupathak223/leetcode/tree/master/1021-remove-outermost-parentheses) |
+| [1143-longest-common-subsequence](https://github.com/Anshupathak223/leetcode/tree/master/1143-longest-common-subsequence) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/Anshupathak223/leetcode/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1189-maximum-number-of-balloons](https://github.com/Anshupathak223/leetcode/tree/master/1189-maximum-number-of-balloons) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Anshupathak223/leetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -169,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/Anshupathak223/leetcode/tree/master/0392-is-subsequence) |
 | [0647-palindromic-substrings](https://github.com/Anshupathak223/leetcode/tree/master/0647-palindromic-substrings) |
 | [1025-divisor-game](https://github.com/Anshupathak223/leetcode/tree/master/1025-divisor-game) |
+| [1143-longest-common-subsequence](https://github.com/Anshupathak223/leetcode/tree/master/1143-longest-common-subsequence) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -281,4 +283,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Anshupathak223/leetcode/tree/master/0005-longest-palindromic-substring) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/Anshupathak223/leetcode/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
